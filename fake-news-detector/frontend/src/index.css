@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ── */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f5f2eb;
+  color: #0f0f0f;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Textarea custom styling ── */
+textarea:focus {
+  outline: none;
+}
+
+/* ── Confidence bar animation ── */
+.confidence-bar {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Card hover lift ── */
+.history-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.history-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0px #0f0f0f;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #e8e4da; }
+::-webkit-scrollbar-thumb { background: #0f0f0f; border-radius: 3px; }
